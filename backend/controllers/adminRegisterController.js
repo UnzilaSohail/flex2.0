@@ -14,7 +14,7 @@ class AdminRegisterController {
           message: 'All fields (name, email, password) are required' 
         });
       }
-
+console.log("test")
       // Check if admin already exists
       const existingAdmin = await Admin.findOne({ email });
       if (existingAdmin) {

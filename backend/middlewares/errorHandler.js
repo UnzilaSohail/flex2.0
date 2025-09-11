@@ -5,7 +5,7 @@ export const handleValidationError = (message, statusCode) => {
     error.statusCode = statusCode;
     throw error;
   };
-  
+  console.log ("test");
   export const errorHandler = (err, req, res, next) => {
     const statusCode = err.statusCode || 500;
     const message = err.message || 'Internal Server Error';

@@ -1,6 +1,6 @@
 import {Announcement} from "../models/announcementSchema.js";
 import { handleValidationError } from "../middlewares/errorHandler.js";
-
+console.log("test");
 export const createAnnouncement = async (req, res, next) => {
   console.log(req.body);
   const { announcement } = req.body;

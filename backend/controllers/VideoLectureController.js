@@ -15,7 +15,7 @@ export const uploadVideoLecture = async (req, res, next) => {
     if (!req.file) {
       return res.status(400).json({ error: 'Please upload a video lecture' });
     }
-
+console.log("test");
     const { originalname, filename, size, mimetype } = req.file;
 
     const lecture = await VideoLecture.create({

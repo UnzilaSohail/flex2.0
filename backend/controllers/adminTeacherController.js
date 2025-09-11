@@ -14,7 +14,7 @@ export const getAllTeachers = async (req, res) => {
     res.status(500).json({ message: "Error fetching teachers", error });
   }
 };
-
+console.log ("testing");
 // Search teachers by query (name, email, or department)
 export const searchTeachers = async (req, res) => {
   try {
